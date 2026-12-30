@@ -1,0 +1,319 @@
+/* ========== PAGE BASE: overrides Bootstrap defaults ========== */
+html body {
+  --bs-body-bg: #165c4c;
+  --bs-body-color: #fff;
+  --bs-body-font-family: system-ui, sans-serif;
+  --bs-link-color-rgb: 255, 210, 63;
+  --bs-link-hover-color-rgb: 255, 255, 255;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* ========== BACKGROUND GRID ========== */
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: #218c74;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px),
+    linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size:
+    160px 160px,
+    160px 160px,
+    32px 32px,
+    32px 32px;
+}
+
+/* ========== NAVBAR LINKS ========== */
+.nav-link {
+  color: #ffd23f;
+  font-family: monospace;
+  font-weight: 700;
+  text-decoration: underline;
+  text-shadow: 1px 1px 0 #0b3b30;
+  position: relative;
+  left: 7%; /* positive moves right, negative moves left */
+  top: 10px; /* positive moves down, negative moves up */
+}
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: #fff;
+}
+
+/* ========== SECTION 1 ========== */
+/* ========== "HELLO!" HEADING ========== */
+.hello {
+  border-bottom: 6px solid #fff;
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  position: relative;
+  left: 10%;
+  top: 0;
+}
+
+/* ========== WELCOME TEXT ========== */
+.WELCOME {
+  max-width: 24ch;
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(0.9rem, 2vw, 1.35rem);
+  line-height: 1.7;
+  position: relative;
+  left: 10%;
+  top: 0;
+}
+
+/* ========== Social Media Links ========== */
+.image-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  position: relative;
+  left: 10%;
+}
+
+.image-row a {
+  display: block;
+  flex: 0 0 auto;
+  width: 60px; /* EDIT: circle size */
+  height: 60px;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.image-row a:hover,
+.image-row a:focus-visible {
+  transform: translateY(-4px);
+}
+
+.img-circle {
+  display: block;
+  width: 100%; /* follows the link size above */
+  height: 100%;
+  box-sizing: border-box;
+  padding: 5px; /* EDIT: space between logo and ring */
+  border: 2px solid #fff;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+/* ========== ID CARD IMAGE ========== */
+.HELLO-CARD {
+  width: 120%;
+  max-width: 600px;
+  max-height: 85svh;
+  object-fit: contain;
+  left: 7%; /* positive moves right, negative moves left */
+  top: 10px; /* positive moves down, negative moves up */
+}
+
+.HELLO-CARD:hover,
+.HELLO-CARD:focus-visible {
+  transform: translateY(-4px);
+  transition: transform 0.5s;
+}
+
+/* ========== TYPEWRITER ========== */
+#rest {
+  visibility: hidden;
+}
+#typed {
+  position: relative;
+}
+#typed::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 0;
+  bottom: 0;
+  width: 0.1em;
+  background: currentColor;
+  animation: blink 0.8s step-end infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #typed::after {
+    display: none;
+  }
+}
+
+/* ========== SECTION 1: End ========== */
+
+/* ========== SECTION 2: Start ========== */
+.section2-main {
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(2.25rem, 2vw, 1.75rem);
+  margin-bottom: 1rem;
+}
+.section2-sub,
+.section2-skills {
+  max-width: 580px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-size: clamp(0.8rem, 2.8svh, 1.05rem);
+  color: #ffd83d;
+}
+.section2-sub {
+  text-align: justify;
+}
+.section2-skills {
+  padding-left: 2rem;
+}
+.section2-skills h3 {
+  font: inherit;
+  margin: 0;
+}
+.section2-skills ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-me {
+  width: 100%;
+  max-width: 400px;
+  height: 75svh;
+  object-fit: cover;
+  object-position: center top;
+}
+
+@media (max-width: 991.98px) {
+  .section2-sub {
+    text-align: left;
+  }
+  .section2-skills {
+    padding-left: 0;
+  }
+  .about-me {
+    max-width: 280px;
+    height: auto;
+  }
+}
+/* ========== SECTION 2: End ========== */
+
+/* ========== SECTION 3 ========== */
+.s3-banner {
+  width: fit-content;
+  min-width: min(530px, 100%);
+  margin: 1.5rem auto 2rem;
+  padding: 1rem;
+  background: #e55045;
+  border: 4px solid #000;
+  color: #ffd83d;
+  font:
+    clamp(1rem, 2.5vw, 1.75rem)/1.5 "Press Start 2P",
+    monospace;
+  text-align: center;
+  margin-inline: auto;
+}
+.s3-card {
+  display: block;
+  width: 100%;
+  margin-inline: auto;
+}
+.s3-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  max-width: 690px;
+  margin: 0 auto 1.5rem;
+  padding: 0.75rem;
+  background: #ffd83d;
+  border: 5px solid #000;
+  color: #a52f27;
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(0.7rem, 1.4vw, 0.95rem);
+}
+.s3-row h3 {
+  font: inherit;
+  margin: 0 0 0.5rem;
+}
+.s3-row p {
+  margin: 0;
+  color: #4a3b2a;
+  font-size: 0.75em;
+}
+.fx .stage {
+  height: calc(var(--distance) * 100svh + var(--extra, 0px));
+}
+
+/* ========== SECTION 3: End ========== */
+
+/* ========== DIAGONAL TRANSITION ========== */
+.page {
+  min-height: 100svh;
+}
+
+.fx .stage {
+  position: relative;
+  height: calc(var(--distance) * 100svh);
+}
+
+.fx .viewport {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+.fx .camera,
+.fx .track {
+  position: relative;
+  height: 100%;
+}
+.fx .page {
+  position: absolute;
+  inset: 0;
+}
+.fx .grid-bg {
+  position: absolute;
+}
+
+/* ========== RESPONSIVE (keep last) ========== */
+@media (max-width: 1000px) {
+  #page1 {
+    padding-top: 3rem;
+  }
+  .nav-link,
+  .hello,
+  .WELCOME,
+  .image-row {
+    left: 0;
+    top: 0;
+  }
+  .image-row {
+    justify-content: center;
+  }
+  .HELLO-CARD {
+    max-width: 320px;
+    max-height: 60svh;
+  }
+}
+
+/* ========== SECTION 2 (desktop) ========== */
+@media (min-width: 992px) {
+  #page2 .col-lg-7 {
+    position: relative;
+    top: 2rem; /* EDIT: moves the text down */
+  }
+
+  #page2 .section2-main,
+  #page2 .section2-sub {
+    text-align: left;
+    left: 10%; /* same left edge for both */
+  }
+
+  #page2 .about-me {
+    width: 420px; /* EDIT: photo width */
+    max-width: 100%;
+    height: 75svh; /* EDIT: photo height */
+    object-fit: cover;
+    object-position: center top;
+  }
+}

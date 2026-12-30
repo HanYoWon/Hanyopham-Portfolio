@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <!-- ========== HEAD: page settings, fonts, stylesheets ========== -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HanYoPham</title>
+    <!-- EDIT: text on the browser tab -->
+
+    <!-- Pixel font (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&display=swap"
+    />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./mainpage.css" />
+  </head>
+
+  <!-- MAIN CONTENTS -->
+  <body>
+    <!-- ========== NAVBAR: menu links ========== -->
+    <header class="position-fixed top-0 start-0 w-100 z-3">
+      <nav class="nav px-3 px-md-4 pt-2">
+        <a class="nav-link" href="#page1">Home</a>
+        <a class="nav-link" href="#page2">About Me</a>
+        <a class="nav-link" href="#page3">Projects</a>
+        <a class="nav-link" href="#socials">Socials</a>
+      </nav>
+    </header>
+
+    <main class="stage">
+      <div class="viewport">
+        <div class="camera">
+          <div class="track">
+            <div class="grid-bg" aria-hidden="true"></div>
+
+            <!-- ========== SECTION 1: Hello ========== -->
+            <section
+              id="page1"
+              class="page d-flex align-items-center"
+              aria-label="Main Page"
+            >
+              <div class="container py-5">
+                <div class="row align-items-center gy-5">
+                  <div
+                    class="col-12 col-lg-7 greeting text-center text-lg-start"
+                  >
+                    <h1
+                      class="hello d-inline-block pb-3 mb-5"
+                      aria-label="Hello!"
+                    >
+                      <span id="typed" aria-hidden="true">Hello!</span
+                      ><span id="rest" aria-hidden="true"></span>
+                    </h1>
+                    <p class="WELCOME mb-0 mx-auto mx-lg-0">
+                      I like Apples and Bananas.
+                    </p>
+                    <div class="image-row">
+                      <a
+                        href="https://www.instagram.com/jhnn.alca?evlk=NDBiN3h4bTlmdjVq"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <img
+                          src="./portfolio images/Instagram.png"
+                          alt="Instagram"
+                          class="img-circle"
+                        />
+                      </a>
+                      <a
+                        href="https://www.facebook.com/josejohann.alcazaren.3"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <img
+                          src="./portfolio images/Facebook.png"
+                          alt="Facebook"
+                          class="img-circle"
+                        />
+                      </a>
+                      <a
+                        href="https://github.com/HanYoWon"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <img
+                          src="./portfolio images/Github.png"
+                          alt="Github"
+                          class="img-circle"
+                        />
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- ========== Social Media Links ========== -->
+
+                  <figure class="col-12 col-lg-5 text-center mb-0">
+                    <img
+                      class="HELLO-CARD img-fluid"
+                      src="./portfolio images/about me.png"
+                      alt="Johann’s ID card"
+                    />
+                  </figure>
+                </div>
+              </div>
+            </section>
+            <!-- ========== SECTION 1: end ========== -->
+
+            <!-- ========== SECTION 2: About Me ========== -->
+            <section id="page2" class="page d-flex align-items-center">
+              <div class="container py-5">
+                <div class="row align-items-center gy-4">
+                  <!-- LEFT: text and skills -->
+                  <div class="col-12 col-lg-7">
+                    <h2 class="section2-main">About Me</h2>
+                    <p class="section2-sub">
+                      I'm a B.S. in Information Technology student currently
+                      studying at Mapúa University. I like listening to music,
+                      doomscrolling, and going on long bike rides. Aside from
+                      these hobbies, I also like coding (with AI cuz I'm a
+                      chud), raging-out on Cisco Packet Tracer, and lately
+                      working out at the gym. Basically, doing anything other
+                      than being a chud.
+                    </p>
+
+                    <h2 class="section2-main mt-4">Proficient at</h2>
+                    <div class="row section2-skills">
+                      <div class="col-6">
+                        <h3>Web Development</h3>
+                        <ul>
+                          <li>HTML</li>
+                          <li>CSS</li>
+                          <li>Basic JavaScript</li>
+                        </ul>
+                        <h3>Programming</h3>
+                        <ul>
+                          <li>C++</li>
+                          <li>Java</li>
+                          <li>Python</li>
+                        </ul>
+                      </div>
+                      <div class="col-6">
+                        <h3>Networking Simulation</h3>
+                        <ul>
+                          <li>Cisco Packet Tracer</li>
+                        </ul>
+                        <h3>Version Control</h3>
+                        <ul>
+                          <li>Git/GitHub</li>
+                        </ul>
+                        <h3>Database System</h3>
+                        <ul>
+                          <li>MySQL</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- RIGHT: photo -->
+                  <figure class="col-12 col-lg-5 text-center mb-0">
+                    <img
+                      class="about-me"
+                      src="./portfolio images/mePic2.jpg"
+                      alt="Johann in a black suit"
+                    />
+                  </figure>
+                </div>
+              </div>
+            </section>
+            <!-- ========== SECTION 2: end ========== -->
+
+            <!-- ========== SECTION 3: Projects and Education ========== -->
+            <section id="page3" class="page d-flex align-items-start justify-content-center">
+              <div class="container py-5">
+
+                <h2 class="s3-banner">Projects</h2>
+                <div class="row g-3 mb-5 justify-content-center">
+                  <!-- EDIT: one column per project -->
+                  <div class="col-6 col-lg-3"><img class="s3-card" src="./portfolio images/projectCard.png" alt="Project 1"></div>
+                  <div class="col-6 col-lg-3"><img class="s3-card" src="./portfolio images/projectCard.png" alt="Project 2"></div>
+                  <div class="col-6 col-lg-3"><img class="s3-card" src="./portfolio images/projectCard.png" alt="Project 3"></div>
+                </div>
+
+                <h2 class="s3-banner">Education and Affiliation</h2>
+
+                <div class="s3-row">
+                  <div><h3>BS Information Technology</h3><p>Mapua University </p></div>
+                  <span>2025-20__</span>
+                </div>
+                <div class="s3-row">
+                  <div><h3>Mapua Game Consensus</h3><p>Public Relations Officer</p></div>
+                  <span>2026-2027</span>
+                </div>
+              </div>
+            </section>
+            <!-- ========== SECTION 3: end ========== -->
+             
+          <!-- end track -->
+        </div>
+        <!-- end camera -->
+      </div>
+      <!-- end viewport -->
+    </main>
+
+    <!-- ========== SCRIPTS: Bootstrap, js ========== -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./source.js"></script>
+  </body>
+</html>
